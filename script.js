@@ -4,22 +4,19 @@
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     // =============================================
-    // CUSTOM CURSOR — Desktop mouse only
+    // CURSOR RING — trails the native pointer (fine pointers only)
     // =============================================
-    const cursor = document.getElementById('cursor');
     const follower = document.getElementById('cursorFollower');
 
     function initCursor() {
-        if (!cursor || !follower) return;
-        if ('ontouchstart' in window || navigator.maxTouchPoints > 0) return;
+        if (!follower) return;
+        if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
         if (reducedMotion) return;
 
-        let mouseX = 0;
-        let mouseY = 0;
-        let cursorX = 0;
-        let cursorY = 0;
-        let followerX = 0;
-        let followerY = 0;
+        let mouseX = -100;
+        let mouseY = -100;
+        let followerX = -100;
+        let followerY = -100;
 
         document.body.classList.add('has-cursor');
 
@@ -35,11 +32,6 @@
         });
 
         function animate() {
-            cursorX += (mouseX - cursorX) * 0.25;
-            cursorY += (mouseY - cursorY) * 0.25;
-            cursor.style.left = cursorX + 'px';
-            cursor.style.top = cursorY + 'px';
-
             followerX += (mouseX - followerX) * 0.1;
             followerY += (mouseY - followerY) * 0.1;
             follower.style.left = followerX + 'px';
@@ -352,20 +344,7 @@
         printResume.addEventListener('click', () => window.print());
     }
 
-    // =============================================
-    // SMOOTH SCROLL — Anchor links
-    // =============================================
-    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-        anchor.addEventListener('click', function (e) {
-            const href = this.getAttribute('href');
-            if (!href || href === '#') return;
-            const target = document.querySelector(href);
-            if (target) {
-                e.preventDefault();
-                const top = target.getBoundingClientRect().top + window.scrollY - 68;
-                window.scrollTo({ top, behavior: 'smooth' });
-            }
-        });
-    });
+    // Anchor scrolling is handled natively: CSS `scroll-behavior: smooth`
+    // (disabled under prefers-reduced-motion) plus `scroll-margin-top` for the fixed nav.
 })();
 

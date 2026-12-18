@@ -18,12 +18,22 @@
   <meta property="og:description" content="5+ years of production experience building scalable web applications with PHP, Laravel, CakePHP &amp; Vue.js." />
   <meta property="og:site_name" content="Md Shariful Islam" />
   <meta property="og:locale" content="en_US" />
-  <meta name="twitter:card" content="summary" />
+  <!-- Social preview image. LinkedIn/Facebook need an absolute URL here: once the site
+       has its domain, change to e.g. https://your-domain/og-image.png and add og:url + canonical. -->
+  <meta property="og:image" content="og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Md Shariful Islam — Software Engineer (PHP, Laravel, CakePHP &amp; Vue.js)" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="og-image.png" />
   <meta name="twitter:title" content="Md Shariful Islam — Software Engineer" />
   <meta name="twitter:description" content="Software Engineer specializing in PHP, Laravel, CakePHP, Vue.js, and scalable web architectures." />
 
-  <!-- Inline SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111110'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='34' fill='%23FFFFFF'%3ES%3Ctspan fill='%23B45309'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E" />
+  <!-- Favicons -->
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,7 +72,6 @@
   <a href="#main" class="skip-link">Skip to main content</a>
 
   <!-- Custom Cursor -->
-  <div class="cursor" id="cursor" aria-hidden="true"></div>
   <div class="cursor-follower" id="cursorFollower" aria-hidden="true"></div>
 
   <!-- Navigation -->
@@ -137,13 +146,13 @@
         <div class="hero__actions anim-hero" data-delay="5">
           <a href="#projects" class="btn btn--primary" data-hover>View Selected Work →</a>
           <a href="#contact" class="btn btn--ghost" data-hover>Get in Touch</a>
-          <button type="button" class="btn btn--ghost" id="printResume" data-hover>Print / Save Résumé</button>
         </div>
 
         <div class="hero__socials anim-hero" data-delay="6">
           <a href="https://github.com/shariful-git" target="_blank" rel="noopener noreferrer" data-hover>GitHub ↗</a>
           <a href="https://www.linkedin.com/in/shariful-lnkdin/" target="_blank" rel="noopener noreferrer" data-hover>LinkedIn ↗</a>
           <a href="https://gitlab.com/shariful-gitlab" target="_blank" rel="noopener noreferrer" data-hover>GitLab ↗</a>
+          <button type="button" class="hero__print" id="printResume" data-hover>Print / Save résumé ⎙</button>
         </div>
       </div>
 
@@ -243,63 +252,63 @@
       </div>
 
       <div class="bento">
-        <div class="bento__cell bento__cell--wide reveal" data-hover>
+        <div class="bento__cell bento__cell--wide reveal">
           <div class="bento__head">
             <span class="bento__num">01</span>
             <h3 class="bento__title">Backend</h3>
           </div>
           <p class="bento__desc">Server-side architecture, RESTful APIs, and maintainable business logic using OOP and SOLID principles.</p>
           <div class="bento__tags">
-            <span class="tag tag--hot" data-hover>PHP</span>
-            <span class="tag tag--hot" data-hover>Laravel</span>
-            <span class="tag tag--hot" data-hover>CakePHP</span>
-            <span class="tag" data-hover>Python</span>
-            <span class="tag" data-hover>RESTful APIs</span>
-            <span class="tag" data-hover>OOP / SOLID</span>
+            <span class="tag tag--hot">PHP</span>
+            <span class="tag tag--hot">Laravel</span>
+            <span class="tag tag--hot">CakePHP</span>
+            <span class="tag">Python</span>
+            <span class="tag">RESTful APIs</span>
+            <span class="tag">OOP / SOLID</span>
           </div>
         </div>
 
-        <div class="bento__cell reveal" data-hover>
+        <div class="bento__cell reveal">
           <div class="bento__head">
             <span class="bento__num">02</span>
             <h3 class="bento__title">Frontend</h3>
           </div>
           <p class="bento__desc">Reactive UI components, interactive dashboards, and clean standards-compliant markup.</p>
           <div class="bento__tags">
-            <span class="tag tag--hot" data-hover>Vue.js</span>
-            <span class="tag" data-hover>JavaScript</span>
-            <span class="tag" data-hover>jQuery</span>
-            <span class="tag" data-hover>W3C Standards</span>
+            <span class="tag tag--hot">Vue.js</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">jQuery</span>
+            <span class="tag">W3C Standards</span>
           </div>
         </div>
 
-        <div class="bento__cell reveal" data-hover>
+        <div class="bento__cell reveal">
           <div class="bento__head">
             <span class="bento__num">03</span>
             <h3 class="bento__title">Data &amp; Infra</h3>
           </div>
           <p class="bento__desc">Relational database optimization, caching, full-text search, and asynchronous queues.</p>
           <div class="bento__tags">
-            <span class="tag tag--hot" data-hover>MySQL</span>
-            <span class="tag" data-hover>Redis</span>
-            <span class="tag" data-hover>RabbitMQ</span>
-            <span class="tag" data-hover>Elasticsearch</span>
-            <span class="tag" data-hover>DB Optimization</span>
+            <span class="tag tag--hot">MySQL</span>
+            <span class="tag">Redis</span>
+            <span class="tag">RabbitMQ</span>
+            <span class="tag">Elasticsearch</span>
+            <span class="tag">DB Optimization</span>
           </div>
         </div>
 
-        <div class="bento__cell bento__cell--wide reveal" data-hover>
+        <div class="bento__cell bento__cell--wide reveal">
           <div class="bento__head">
             <span class="bento__num">04</span>
             <h3 class="bento__title">Domain &amp; Delivery</h3>
           </div>
           <p class="bento__desc">End-to-end delivery for government agencies and international clients, from analysis to production support.</p>
           <div class="bento__tags">
-            <span class="tag tag--hot" data-hover>Govt. Projects</span>
-            <span class="tag tag--hot" data-hover>International Clients</span>
-            <span class="tag" data-hover>Requirement Analysis</span>
-            <span class="tag" data-hover>System Support</span>
-            <span class="tag" data-hover>ML &amp; IT Support</span>
+            <span class="tag tag--hot">Govt. Projects</span>
+            <span class="tag tag--hot">International Clients</span>
+            <span class="tag">Requirement Analysis</span>
+            <span class="tag">System Support</span>
+            <span class="tag">ML &amp; IT Support</span>
           </div>
         </div>
       </div>
@@ -322,7 +331,7 @@
             <span class="tl__date">Feb 2026 — Present</span>
             <span class="tl__badge tl__badge--live">Current</span>
           </div>
-          <div class="tl__card" data-hover>
+          <div class="tl__card">
             <div class="tl__card-head">
               <div>
                 <h3 class="tl__role">Software Engineer</h3>
@@ -348,7 +357,7 @@
             <span class="tl__date">Mar 2021 — Dec 2025</span>
             <span class="tl__badge">4.8 Years</span>
           </div>
-          <div class="tl__card" data-hover>
+          <div class="tl__card">
             <div class="tl__card-head">
               <div>
                 <h3 class="tl__role">Software Engineer</h3>
@@ -374,7 +383,7 @@
             <span class="tl__date">Jan 2021 — Feb 2021</span>
             <span class="tl__badge">2 Months</span>
           </div>
-          <div class="tl__card" data-hover>
+          <div class="tl__card">
             <div class="tl__card-head">
               <div>
                 <h3 class="tl__role">Jr. Software Engineer</h3>
@@ -514,7 +523,7 @@
         <span class="eyebrow-text">Education &amp; Certification</span>
       </div>
       <div class="edu-grid">
-        <article class="edu reveal" data-hover>
+        <article class="edu reveal">
           <div class="edu__top">
             <div class="edu__icon" aria-hidden="true">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
@@ -537,7 +546,7 @@
           </div>
         </article>
 
-        <article class="edu reveal" data-hover>
+        <article class="edu reveal">
           <div class="edu__top">
             <div class="edu__icon" aria-hidden="true">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
@@ -567,10 +576,12 @@
   <section class="contact" id="contact">
     <span class="section__bg-num" aria-hidden="true">06</span>
     <div class="wrap">
+      <div class="section__head reveal">
+        <span class="eyebrow-num">06</span>
+        <span class="eyebrow-text">Contact</span>
+      </div>
       <div class="contact__layout">
         <div class="contact__left reveal">
-          <span class="eyebrow-num">06</span>
-          <span class="eyebrow-text">Contact</span>
           <h2 class="contact__heading">Let's work<br><em>together.</em></h2>
           <p class="contact__note">Based in Bangladesh — currently working remotely from home. Response within 24 hours.</p>
           <div class="contact__avail">
