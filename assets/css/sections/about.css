@@ -1,0 +1,139 @@
+/* About */
+
+.about {
+  position: relative;
+  overflow: hidden;
+  padding: 7rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.about__heading {
+  font-size: clamp(1.45rem, 2.8vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.38;
+  margin-bottom: 1.35rem;
+}
+
+.about__heading em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.about__text {
+  font-size: 0.95rem;
+  color: var(--text-dim);
+  line-height: 1.8;
+  margin-bottom: 1.15rem;
+}
+
+.about__text strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.about__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--green);
+  background: var(--green-dim);
+  border: 1px solid rgba(21,128,61,0.2);
+  padding: 0.55rem 1.1rem;
+  border-radius: 100px;
+  margin-top: 0.6rem;
+}
+
+.about__card {
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 1.65rem;
+  box-shadow: var(--shadow-card);
+}
+
+.about__card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.about__card-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+
+.about__card-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-dim);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 0.22rem 0.6rem;
+  border-radius: 100px;
+}
+
+.about__facts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.about__fact {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.about__fact:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.about__fact dt {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-faint);
+  flex-shrink: 0;
+}
+
+.about__fact dd {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--text);
+  text-align: right;
+}
+
+.status-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+  flex-shrink: 0;
+  animation: dotPulse 2s ease-in-out infinite;
+}
+
+@keyframes dotPulse {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(21,128,61,0.35); }
+  50%      { opacity: .7; box-shadow: 0 0 0 6px rgba(21,128,61,0);  }
+}

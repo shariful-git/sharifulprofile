@@ -1,0 +1,53 @@
+/* Print stylesheet */
+
+@media print {
+  body::after,
+  .cursor,
+  .cursor-follower,
+  .skip-link,
+  nav,
+  .mob-nav,
+  .hero__actions,
+  .hero__blob,
+  .section__bg-num {
+    display: none !important;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #111110 !important;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 1.5rem 0;
+    background: #FFFFFF !important;
+  }
+
+  .about, .skills, .experience, .projects, .education, .contact {
+    padding: 1.75rem 0;
+    background: #FFFFFF !important;
+  }
+
+  /* keep individual cards whole instead of whole sections (avoids blank pages) */
+  .hero__panel, .about__card, .bento__cell, .tl__item, .proj-card, .edu, .contact__avail, .ch-link {
+    break-inside: avoid;
+  }
+
+  .section__head { break-after: avoid; }
+
+  /* dark banners waste ink and add nothing on paper */
+  .proj-card__visual,
+  .hero__cv,
+  .cv-modal { display: none !important; }
+
+  .reveal, .anim-hero {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .hero__panel, .about__card, .bento__cell, .tl__card, .proj-card, .edu, .contact__avail {
+    box-shadow: none !important;
+    border-color: #D4D4CE !important;
+  }
+}

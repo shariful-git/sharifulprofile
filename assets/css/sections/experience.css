@@ -1,0 +1,197 @@
+/* Experience (timeline) */
+
+.experience {
+  position: relative;
+  overflow: hidden;
+  padding: 7rem 0;
+}
+
+.tl__item {
+  display: grid;
+  grid-template-columns: 24px 190px 1fr;
+  gap: 1.25rem;
+  padding-bottom: 2.5rem;
+}
+
+.tl__item:last-child { padding-bottom: 0; }
+
+.tl__marker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 4px;
+}
+
+.tl__dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  border: 2px solid var(--text-faint);
+  background: var(--bg);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.tl__dot--active {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+.tl__dot--active::after {
+  content: '';
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+  border: 2px solid var(--accent-glow);
+}
+
+.tl__line {
+  width: 2px;
+  flex: 1;
+  background: rgba(17,17,16,0.16);
+  margin-top: 6px;
+}
+
+.tl__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-top: 2px;
+}
+
+.tl__date {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--text-faint);
+}
+
+.tl__badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.2rem 0.55rem;
+  border-radius: 100px;
+  background: var(--bg-card);
+  color: var(--text-faint);
+  border: 1px solid var(--border);
+  width: fit-content;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tl__badge--live {
+  background: var(--green-dim);
+  color: var(--green);
+  border-color: transparent;
+}
+
+.tl__card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+
+.tl__card:hover {
+  border-color: var(--border-h);
+  box-shadow: 0 8px 24px rgba(20,20,19,0.06);
+  transform: translateY(-2px);
+}
+
+.tl__card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.tl__mode {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-dim);
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  padding: 0.25rem 0.65rem;
+  border-radius: 100px;
+  white-space: nowrap;
+}
+
+.tl__mode--remote {
+  color: var(--green);
+  background: var(--green-dim);
+  border-color: rgba(21,128,61,0.2);
+}
+
+.tl__role {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  margin-bottom: 0.2rem;
+}
+
+.tl__company {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  color: var(--accent);
+  margin-bottom: 0.2rem;
+}
+
+.tl__loc {
+  font-size: 0.76rem;
+  color: var(--text-faint);
+  margin-bottom: 0.85rem;
+}
+
+.tl__desc {
+  font-size: 0.88rem;
+  color: var(--text-dim);
+  line-height: 1.7;
+  margin-bottom: 0.9rem;
+}
+
+.tl__points {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-bottom: 1.15rem;
+  padding-left: 1rem;
+  list-style: disc;
+}
+
+.tl__points li {
+  font-size: 0.83rem;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+
+.tl__points li::marker {
+  color: var(--accent);
+}
+
+.tl__points strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.tl__tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border);
+}
+
+.tl__tech span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  padding: 0.22rem 0.58rem;
+  border-radius: 100px;
+}

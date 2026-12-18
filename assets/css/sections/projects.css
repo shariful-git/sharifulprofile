@@ -1,0 +1,189 @@
+/* Projects */
+
+.projects {
+  position: relative;
+  overflow: hidden;
+  padding: 7rem 0;
+  background: var(--bg-raised);
+}
+
+.proj-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.15rem;
+}
+
+.proj-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 1.65rem;
+  display: flex;
+  flex-direction: column;
+  color: var(--text);
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s var(--ease);
+}
+
+.proj-card__visual {
+  min-height: 118px;
+  margin-bottom: 1.25rem;
+  padding: 1.25rem;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: calc(var(--r-lg) - 3px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  position: relative;
+  color: #fff;
+  background: linear-gradient(135deg, #292926, #111110);
+}
+
+.proj-card__visual::after {
+  content: '';
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  right: -40px;
+  bottom: -75px;
+  border: 1px solid rgba(255,255,255,0.22);
+  border-radius: 50%;
+  box-shadow: 0 0 0 24px rgba(255,255,255,0.05);
+}
+
+.proj-card__visual span {
+  position: relative;
+  z-index: 1;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.proj-card__visual small {
+  position: relative;
+  z-index: 1;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  opacity: 0.78;
+}
+
+/* Banner tints stay inside the site palette: amber, charcoal and green */
+.proj-card__visual--travel     { background: linear-gradient(135deg, #B45309, #7C2D12); }
+.proj-card__visual--education  { background: linear-gradient(135deg, #3D3D39, #111110); }
+.proj-card__visual--regulatory { background: linear-gradient(135deg, #15803D, #14532D); }
+.proj-card__visual--saas       { background: linear-gradient(135deg, #92400E, #451A03); }
+.proj-card__visual--government { background: linear-gradient(135deg, #166534, #052E16); }
+.proj-card__visual--enterprise { background: linear-gradient(135deg, #57534E, #1C1917); }
+
+.proj-card:hover {
+  border-color: rgba(180,83,9,0.35);
+  box-shadow: 0 12px 30px rgba(20,20,19,0.07);
+  transform: translateY(-3px);
+}
+
+.proj-card__top {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.proj-card__num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.proj-card__cat {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-dim);
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  padding: 0.2rem 0.55rem;
+  border-radius: 100px;
+}
+
+.proj-card__arrow {
+  margin-left: auto;
+  font-size: 1.15rem;
+  color: var(--text-faint);
+  transition: color 0.2s, transform 0.2s;
+}
+
+.proj-card:hover .proj-card__arrow {
+  color: var(--accent);
+  transform: translate(3px, -3px);
+}
+
+.proj-card__name {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.2rem;
+  transition: color 0.2s;
+}
+
+.proj-card:hover .proj-card__name {
+  color: var(--accent);
+}
+
+.proj-card__url {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--accent);
+  margin-bottom: 0.85rem;
+  word-break: break-all;
+}
+
+.proj-card__desc {
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  line-height: 1.65;
+  margin-bottom: 0.8rem;
+  flex: 1;
+}
+
+.proj-card__impact {
+  font-size: 0.76rem;
+  color: var(--text-dim);
+  line-height: 1.55;
+  margin-bottom: 1.15rem;
+}
+
+.proj-card__impact strong {
+  color: var(--accent);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-right: 0.35rem;
+}
+
+.proj-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border);
+}
+
+.proj-card__tags span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  padding: 0.24rem 0.6rem;
+  background: var(--bg-raised);
+  color: var(--text-dim);
+  border-radius: 100px;
+  border: 1px solid var(--border);
+  white-space: nowrap;
+}

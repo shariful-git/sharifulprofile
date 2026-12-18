@@ -1,0 +1,26 @@
+/* Cursor ring */
+
+/* A soft ring that trails the native pointer — an accent, not a replacement. */
+.cursor-follower {
+  display: none;
+  position: fixed;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 10000;
+  transition: width 0.25s var(--ease), height 0.25s var(--ease), border-color 0.25s, background 0.25s;
+}
+
+.has-cursor .cursor-follower {
+  display: block;
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba(17,17,16,0.22);
+  transform: translate(-50%, -50%);
+}
+
+.has-cursor .cursor-follower.hovering {
+  width: 52px;
+  height: 52px;
+  border-color: rgba(180,83,9,0.55);
+  background: rgba(180,83,9,0.07);
+}

@@ -1,0 +1,109 @@
+/* CV preview modal */
+
+body.cv-open { overflow: hidden; }
+body.cv-open .cursor-follower { display: none; }
+
+.cv-modal {
+  width: min(980px, calc(100vw - 3rem));
+  height: calc(100vh - 3rem);
+  max-width: none;
+  max-height: none;
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--border-h);
+  border-radius: var(--r-lg);
+  background: var(--bg);
+  color: var(--text);
+  box-shadow: 0 30px 80px rgba(17,17,16,0.28);
+  overflow: hidden;
+}
+
+.cv-modal[open] {
+  display: flex;
+  flex-direction: column;
+  animation: cvIn 0.32s var(--ease);
+}
+
+.cv-modal::backdrop {
+  background: rgba(17,17,16,0.55);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.cv-modal[open]::backdrop { animation: cvFade 0.32s var(--ease); }
+
+@keyframes cvIn {
+  from { opacity: 0; transform: translateY(16px) scale(0.985); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes cvFade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.cv-modal__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1rem 1rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(165deg, #FFFFFF 0%, #FAF9F6 100%);
+}
+
+.cv-modal__eyebrow {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-bottom: 0.15rem;
+}
+
+.cv-modal__title {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.cv-modal__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.cv-modal__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  margin-left: 0.25rem;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--bg-raised);
+  color: var(--text-dim);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.cv-modal__close:hover {
+  background: var(--bg-hover);
+  color: var(--text);
+  border-color: var(--border-h);
+}
+
+.cv-modal__body {
+  flex: 1;
+  min-height: 0;
+  background: #525659; /* matches the browser PDF viewer, so there's no flash while it loads */
+}
+
+.cv-modal__frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}

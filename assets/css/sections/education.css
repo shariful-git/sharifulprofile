@@ -1,0 +1,133 @@
+/* Education & certifications */
+
+.education {
+  position: relative;
+  overflow: hidden;
+  padding: 7rem 0;
+}
+
+.edu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.edu {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+
+.edu:hover {
+  border-color: rgba(180,83,9,0.3);
+  box-shadow: 0 12px 30px rgba(20,20,19,0.06);
+  transform: translateY(-2px);
+}
+
+.edu__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.edu__icon {
+  width: 44px; height: 44px;
+  border-radius: var(--r);
+  background: var(--accent-glow);
+  color: var(--accent);
+  border: 1px solid rgba(180,83,9,0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edu__badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-dim);
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  padding: 0.25rem 0.65rem;
+  border-radius: 100px;
+}
+
+.edu__type {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.edu__title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.12rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.35rem;
+}
+
+.edu__field {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.35rem;
+}
+
+.edu__inst {
+  font-size: 0.84rem;
+  color: var(--text-dim);
+  margin-bottom: 0.35rem;
+}
+
+.edu__year {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--text-faint);
+  margin-bottom: 1.25rem;
+}
+
+.edu__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: auto;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--border);
+}
+
+.edu__tags span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  padding: 0.24rem 0.6rem;
+  border-radius: 100px;
+}
+
+.edu__cert {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--green);
+  background: var(--green-dim);
+  border: 1px solid rgba(21,128,61,0.2);
+  padding: 0.25rem 0.65rem;
+  border-radius: 100px;
+}

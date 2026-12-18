@@ -1,0 +1,97 @@
+/* Skills (bento grid) */
+
+.skills {
+  position: relative;
+  overflow: hidden;
+  padding: 7rem 0;
+  background: var(--bg-raised);
+}
+
+.bento {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.15rem;
+}
+
+.bento__cell {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+
+.bento__cell:hover {
+  border-color: var(--border-h);
+  box-shadow: 0 8px 24px rgba(20,20,19,0.06);
+  transform: translateY(-2px);
+}
+
+.bento__cell--wide { grid-column: span 2; }
+
+.bento__head {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.bento__num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--accent);
+  background: var(--accent-glow);
+  padding: 0.2rem 0.45rem;
+  border-radius: 4px;
+}
+
+.bento__title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.bento__desc {
+  font-size: 0.83rem;
+  color: var(--text-dim);
+  line-height: 1.65;
+  margin-bottom: 1.25rem;
+}
+
+.bento__tags { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: auto; }
+
+.tag {
+  font-size: 0.78rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 100px;
+  background: var(--bg-hover);
+  color: var(--text-dim);
+  border: 1px solid transparent;
+  transition: all 0.2s;
+}
+
+.tag:hover {
+  border-color: var(--border-h);
+  color: var(--text);
+  background: var(--bg-raised);
+}
+
+.tag--hot {
+  background: var(--accent-glow);
+  color: var(--accent);
+  border-color: rgba(180,83,9,0.2);
+}
+
+.tag--hot:hover {
+  background: var(--accent-mid);
+  border-color: rgba(180,83,9,0.35);
+  color: var(--accent);
+}

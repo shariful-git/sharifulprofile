@@ -19,26 +19,26 @@
   <meta property="og:site_name" content="Md Shariful Islam" />
   <meta property="og:locale" content="en_US" />
   <!-- Social preview image. LinkedIn/Facebook need an absolute URL here: once the site
-       has its domain, change to e.g. https://your-domain/og-image.png and add og:url + canonical. -->
-  <meta property="og:image" content="og-image.png" />
+       has its domain, change to e.g. https://your-domain/assets/images/og-image.png and add og:url + canonical. -->
+  <meta property="og:image" content="assets/images/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Md Shariful Islam — Software Engineer (PHP, Laravel, CakePHP &amp; Vue.js)" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="og-image.png" />
+  <meta name="twitter:image" content="assets/images/og-image.png" />
   <meta name="twitter:title" content="Md Shariful Islam — Software Engineer" />
   <meta name="twitter:description" content="Software Engineer specializing in PHP, Laravel, CakePHP, Vue.js, and scalable web architectures." />
 
   <!-- Favicons -->
   <link rel="icon" href="favicon.ico" sizes="32x32" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
   <link rel="manifest" href="site.webmanifest" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600;1,700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/main.css">
   <noscript><style>.reveal,.anim-hero{opacity:1!important;transform:none!important;}</style></noscript>
 
   <script type="application/ld+json">
@@ -110,6 +110,7 @@
       <div class="mob-nav__foot">
         <a href="mailto:mdsharifulkawsar@gmail.com">mdsharifulkawsar@gmail.com</a>
         <a href="tel:+8801854103003">+880 1854 103 003</a>
+        <a href="assets/documents/Md-Shariful-Islam-CV.pdf" target="_blank" rel="noopener" class="mob-nav__cv">Open my CV (PDF) ↗</a>
       </div>
     </div>
   </div>
@@ -152,7 +153,10 @@
           <a href="https://github.com/shariful-git" target="_blank" rel="noopener noreferrer" data-hover>GitHub ↗</a>
           <a href="https://www.linkedin.com/in/shariful-lnkdin/" target="_blank" rel="noopener noreferrer" data-hover>LinkedIn ↗</a>
           <a href="https://gitlab.com/shariful-gitlab" target="_blank" rel="noopener noreferrer" data-hover>GitLab ↗</a>
-          <button type="button" class="hero__print" id="printResume" data-hover>Print / Save résumé ⎙</button>
+          <span class="hero__cv">
+            <a href="assets/documents/Md-Shariful-Islam-CV.pdf" target="_blank" rel="noopener" class="hero__cv-preview" data-cv-preview data-hover><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Preview CV</a>
+            <a href="assets/documents/Md-Shariful-Islam-CV.pdf" download="Md-Shariful-Islam-CV.pdf" class="hero__cv-download" data-hover>Download ↓</a>
+          </span>
         </div>
       </div>
 
@@ -195,434 +199,509 @@
 
   <!-- ======================== MAIN CONTENT ======================== -->
   <main id="main">
-  <!-- ======================== ABOUT ======================== -->
-  <section class="about" id="about">
-    <span class="section__bg-num" aria-hidden="true">01</span>
-    <div class="wrap">
-      <div class="section__head reveal">
-        <span class="eyebrow-num">01</span>
-        <span class="eyebrow-text">About Me</span>
-      </div>
-
-      <div class="about__grid">
-        <div class="about__body reveal">
-          <h2 class="about__heading">I build web systems that <em>actually matter</em> — from nation-wide digital governance to international platforms.</h2>
-          <p class="about__text">
-            I'm a Software Engineer with 5+ years of experience designing and maintaining reliable web applications. Currently working <strong>remotely from home</strong> at NZ World Tours &amp; Travels, I turn complex requirements into clean, maintainable PHP, Laravel, CakePHP, and Vue.js systems.
-          </p>
-          <p class="about__text">
-            Previously, over nearly five years at Tappware Solution Limited, I contributed to large-scale government initiatives including <strong>D-Nothi</strong> and <strong>BSEC IPO</strong> alongside international platforms across the UK and US.
-          </p>
+    <!-- ======================== ABOUT ======================== -->
+    <section class="about" id="about">
+      <span class="section__bg-num" aria-hidden="true">01</span>
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="eyebrow-num">01</span>
+          <span class="eyebrow-text">About Me</span>
         </div>
 
-        <aside class="about__card reveal">
-          <div class="about__card-head">
-            <span class="about__card-eyebrow">Quick Profile</span>
+        <div class="about__grid">
+          <div class="about__body reveal">
+            <h2 class="about__heading">I build web systems that <em>actually matter</em> — from nation-wide digital governance to international platforms.</h2>
+            <p class="about__text">
+              I'm a Software Engineer with 5+ years of experience designing and maintaining reliable web applications. Currently working <strong>remotely from home</strong> at NZ World Tours &amp; Travels, I turn complex requirements into clean, maintainable PHP, Laravel, CakePHP, and Vue.js systems.
+            </p>
+            <p class="about__text">
+              Previously, over nearly five years at Tappware Solution Limited, I contributed to large-scale government initiatives including <strong>D-Nothi</strong> and <strong>BSEC IPO</strong> alongside international platforms across the UK and US.
+            </p>
           </div>
-          <dl class="about__facts">
-            <div class="about__fact">
-              <dt>Work Mode</dt>
-              <dd>Remote (Work From Home)</dd>
+
+          <aside class="about__card reveal">
+            <div class="about__card-head">
+              <span class="about__card-eyebrow">Quick Profile</span>
             </div>
-            <div class="about__fact">
-              <dt>Location</dt>
-              <dd>Dhaka / Cumilla, Bangladesh</dd>
-            </div>
-            <div class="about__fact">
-              <dt>Education</dt>
-              <dd>BSc in CSE · BUBT (2020)</dd>
-            </div>
-            <div class="about__fact">
-              <dt>Availability</dt>
-              <dd>Remote or On-site (Mid-Level)</dd>
-            </div>
-          </dl>
-        </aside>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================== SKILLS ======================== -->
-  <section class="skills" id="skills">
-    <span class="section__bg-num" aria-hidden="true">02</span>
-    <div class="wrap">
-      <div class="section__head reveal">
-        <span class="eyebrow-num">02</span>
-        <span class="eyebrow-text">Skills &amp; Stack</span>
-      </div>
-
-      <div class="bento">
-        <div class="bento__cell bento__cell--wide reveal">
-          <div class="bento__head">
-            <span class="bento__num">01</span>
-            <h3 class="bento__title">Backend</h3>
-          </div>
-          <p class="bento__desc">Server-side architecture, RESTful APIs, and maintainable business logic using OOP and SOLID principles.</p>
-          <div class="bento__tags">
-            <span class="tag tag--hot">PHP</span>
-            <span class="tag tag--hot">Laravel</span>
-            <span class="tag tag--hot">CakePHP</span>
-            <span class="tag">Python</span>
-            <span class="tag">RESTful APIs</span>
-            <span class="tag">OOP / SOLID</span>
-          </div>
-        </div>
-
-        <div class="bento__cell reveal">
-          <div class="bento__head">
-            <span class="bento__num">02</span>
-            <h3 class="bento__title">Frontend</h3>
-          </div>
-          <p class="bento__desc">Reactive UI components, interactive dashboards, and clean standards-compliant markup.</p>
-          <div class="bento__tags">
-            <span class="tag tag--hot">Vue.js</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">jQuery</span>
-            <span class="tag">W3C Standards</span>
-          </div>
-        </div>
-
-        <div class="bento__cell reveal">
-          <div class="bento__head">
-            <span class="bento__num">03</span>
-            <h3 class="bento__title">Data &amp; Infra</h3>
-          </div>
-          <p class="bento__desc">Relational database optimization, caching, full-text search, and asynchronous queues.</p>
-          <div class="bento__tags">
-            <span class="tag tag--hot">MySQL</span>
-            <span class="tag">Redis</span>
-            <span class="tag">RabbitMQ</span>
-            <span class="tag">Elasticsearch</span>
-            <span class="tag">DB Optimization</span>
-          </div>
-        </div>
-
-        <div class="bento__cell bento__cell--wide reveal">
-          <div class="bento__head">
-            <span class="bento__num">04</span>
-            <h3 class="bento__title">Domain &amp; Delivery</h3>
-          </div>
-          <p class="bento__desc">End-to-end delivery for government agencies and international clients, from analysis to production support.</p>
-          <div class="bento__tags">
-            <span class="tag tag--hot">Govt. Projects</span>
-            <span class="tag tag--hot">International Clients</span>
-            <span class="tag">Requirement Analysis</span>
-            <span class="tag">System Support</span>
-            <span class="tag">ML &amp; IT Support</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================== EXPERIENCE ======================== -->
-  <section class="experience" id="experience">
-    <span class="section__bg-num" aria-hidden="true">03</span>
-    <div class="wrap">
-      <div class="section__head reveal">
-        <span class="eyebrow-num">03</span>
-        <span class="eyebrow-text">Career Timeline</span>
-      </div>
-
-      <div class="tl">
-        <article class="tl__item reveal">
-          <div class="tl__marker"><div class="tl__dot tl__dot--active"></div><div class="tl__line"></div></div>
-          <div class="tl__meta">
-            <span class="tl__date">Feb 2026 — Present</span>
-            <span class="tl__badge tl__badge--live">Current</span>
-          </div>
-          <div class="tl__card">
-            <div class="tl__card-head">
-              <div>
-                <h3 class="tl__role">Software Engineer</h3>
-                <p class="tl__company">NZ World Tours &amp; Travels</p>
+            <dl class="about__facts">
+              <div class="about__fact">
+                <dt>Work Mode</dt>
+                <dd>Remote (Work From Home)</dd>
               </div>
-              <span class="tl__mode tl__mode--remote">Remote · WFH</span>
-            </div>
-            <p class="tl__loc">Banani, Dhaka</p>
-            <ul class="tl__points">
-              <li>Develop and maintain booking, itinerary, and travel portal features for <strong>mynztrip.com</strong> using OOP PHP and Laravel.</li>
-              <li>Implement scalable backend modules and responsive UI updates in a fast-paced remote workflow.</li>
-              <li>Collaborate remotely with product and operations teams to ship reliable releases.</li>
-            </ul>
-            <div class="tl__tech">
-              <span>PHP (OOP)</span><span>Laravel</span><span>MySQL</span><span>JavaScript</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="tl__item reveal">
-          <div class="tl__marker"><div class="tl__dot"></div><div class="tl__line"></div></div>
-          <div class="tl__meta">
-            <span class="tl__date">Mar 2021 — Dec 2025</span>
-            <span class="tl__badge">4.8 Years</span>
-          </div>
-          <div class="tl__card">
-            <div class="tl__card-head">
-              <div>
-                <h3 class="tl__role">Software Engineer</h3>
-                <p class="tl__company">Tappware Solution Limited</p>
+              <div class="about__fact">
+                <dt>Location</dt>
+                <dd>Dhaka / Cumilla, Bangladesh</dd>
               </div>
-              <span class="tl__mode">Dhaka</span>
-            </div>
-            <p class="tl__loc">SEL Trident Tower (14F), Purana Paltan, Dhaka-1000</p>
-            <ul class="tl__points">
-              <li>Engineered modules for <strong>E-Nothi / D-Nothi</strong> (a2i), connecting 15,000+ government offices with electronic filing and digital signatures.</li>
-              <li>Built and supported <strong>BSEC IPO Application</strong>, <strong>LAAT (UK)</strong>, <strong>PMS (UK)</strong>, and <strong>Georgia SoftWorks</strong>.</li>
-              <li>Handled database optimization, system planning, requirement analysis, and production support.</li>
-            </ul>
-            <div class="tl__tech">
-              <span>PHP</span><span>Laravel</span><span>CakePHP</span><span>Vue.js</span><span>MySQL</span><span>Redis</span><span>RabbitMQ</span><span>Elasticsearch</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="tl__item reveal">
-          <div class="tl__marker"><div class="tl__dot"></div></div>
-          <div class="tl__meta">
-            <span class="tl__date">Jan 2021 — Feb 2021</span>
-            <span class="tl__badge">2 Months</span>
-          </div>
-          <div class="tl__card">
-            <div class="tl__card-head">
-              <div>
-                <h3 class="tl__role">Jr. Software Engineer</h3>
-                <p class="tl__company">ASSIST</p>
+              <div class="about__fact">
+                <dt>Education</dt>
+                <dd>BSc in CSE · BUBT (2020)</dd>
               </div>
-              <span class="tl__mode">Dhaka</span>
+              <div class="about__fact">
+                <dt>Availability</dt>
+                <dd>Remote or On-site (Mid-Level)</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== SKILLS ======================== -->
+    <section class="skills" id="skills">
+      <span class="section__bg-num" aria-hidden="true">02</span>
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="eyebrow-num">02</span>
+          <span class="eyebrow-text">Skills &amp; Stack</span>
+        </div>
+
+        <div class="bento">
+          <div class="bento__cell bento__cell--wide reveal">
+            <div class="bento__head">
+              <span class="bento__num">01</span>
+              <h3 class="bento__title">Backend</h3>
             </div>
-            <p class="tl__loc">Mirpur 6, Dhaka 1216</p>
-            <ul class="tl__points">
-              <li>Implemented features and resolved bugs under senior supervision following coding standards and version control.</li>
-              <li>Participated in code reviews, testing, and close collaboration with senior engineers, designers, and QA.</li>
-            </ul>
-            <div class="tl__tech">
-              <span>PHP</span><span>JavaScript</span><span>Version Control</span><span>Testing</span>
+            <p class="bento__desc">Server-side architecture, RESTful APIs, and maintainable business logic using OOP and SOLID principles.</p>
+            <div class="bento__tags">
+              <span class="tag tag--hot">PHP</span>
+              <span class="tag tag--hot">Laravel</span>
+              <span class="tag tag--hot">CakePHP</span>
+              <span class="tag">Python</span>
+              <span class="tag">RESTful APIs</span>
+              <span class="tag">OOP / SOLID</span>
             </div>
           </div>
-        </article>
-      </div>
-    </div>
-  </section>
 
-  <!-- ======================== PROJECTS ======================== -->
-  <section class="projects" id="projects">
-    <span class="section__bg-num" aria-hidden="true">04</span>
-    <div class="wrap">
-      <div class="section__head reveal">
-        <span class="eyebrow-num">04</span>
-        <span class="eyebrow-text">Selected Work</span>
-      </div>
-
-      <div class="proj-grid">
-        <a href="https://www.mynztrip.com" target="_blank" rel="noopener noreferrer" class="proj-card reveal" data-hover>
-          <div class="proj-card__visual proj-card__visual--travel" aria-hidden="true"><span>NZ</span><small>Travel systems</small></div>
-          <div class="proj-card__top">
-            <span class="proj-card__num">01</span>
-            <span class="proj-card__cat">Travel Platform</span>
-            <span class="proj-card__arrow">↗</span>
-          </div>
-          <h3 class="proj-card__name">mynztrip.com</h3>
-          <p class="proj-card__url">www.mynztrip.com</p>
-          <p class="proj-card__desc">Travel platform providing seamless trip planning, booking services, itinerary management, and curated travel experiences.</p>
-          <p class="proj-card__impact"><strong>Contribution</strong> Booking, itinerary, and travel portal features</p>
-          <div class="proj-card__tags">
-            <span>PHP</span><span>Laravel</span><span>International</span>
-          </div>
-        </a>
-
-        <a href="https://www.laat.ac.uk" target="_blank" rel="noopener noreferrer" class="proj-card reveal" data-hover>
-          <div class="proj-card__visual proj-card__visual--education" aria-hidden="true"><span>LAAT</span><small>Higher education</small></div>
-          <div class="proj-card__top">
-            <span class="proj-card__num">02</span>
-            <span class="proj-card__cat">Higher Education</span>
-            <span class="proj-card__arrow">↗</span>
-          </div>
-          <h3 class="proj-card__name">LAAT</h3>
-          <p class="proj-card__url">www.laat.ac.uk</p>
-          <p class="proj-card__desc">London Academy for Applied Technology — UK Higher Education platform partnered with Plymouth Marjon University.</p>
-          <p class="proj-card__impact"><strong>Scope</strong> International education platform delivery</p>
-          <div class="proj-card__tags">
-            <span>PHP</span><span>Laravel</span><span>International</span>
-          </div>
-        </a>
-
-        <a href="https://bsec-ipo.tappware.com" target="_blank" rel="noopener noreferrer" class="proj-card reveal" data-hover>
-          <div class="proj-card__visual proj-card__visual--regulatory" aria-hidden="true"><span>BSEC</span><small>Regulatory workflow</small></div>
-          <div class="proj-card__top">
-            <span class="proj-card__num">03</span>
-            <span class="proj-card__cat">Govt. Regulatory</span>
-            <span class="proj-card__arrow">↗</span>
-          </div>
-          <h3 class="proj-card__name">BSEC IPO Application</h3>
-          <p class="proj-card__url">bsec-ipo.tappware.com</p>
-          <p class="proj-card__desc">Bangladesh Securities and Exchange Commission portal enabling digital IPO applications with regulatory compliance.</p>
-          <p class="proj-card__impact"><strong>Outcome</strong> Digitized IPO application workflows</p>
-          <div class="proj-card__tags">
-            <span>PHP</span><span>Laravel</span><span>Government</span>
-          </div>
-        </a>
-
-        <a href="https://prac-sys.co.uk" target="_blank" rel="noopener noreferrer" class="proj-card reveal" data-hover>
-          <div class="proj-card__visual proj-card__visual--saas" aria-hidden="true"><span>PMS</span><small>Practice operations</small></div>
-          <div class="proj-card__top">
-            <span class="proj-card__num">04</span>
-            <span class="proj-card__cat">Accounting SaaS</span>
-            <span class="proj-card__arrow">↗</span>
-          </div>
-          <h3 class="proj-card__name">PMS — Practice Management</h3>
-          <p class="proj-card__url">prac-sys.co.uk</p>
-          <p class="proj-card__desc">Accounting practice management system built to improve workflow productivity and client relationships for UK firms.</p>
-          <p class="proj-card__impact"><strong>Focus</strong> Workflow productivity and client operations</p>
-          <div class="proj-card__tags">
-            <span>PHP</span><span>Laravel</span><span>International</span>
-          </div>
-        </a>
-
-        <a href="https://digital.nothi.gov.bd" target="_blank" rel="noopener noreferrer" class="proj-card reveal" data-hover>
-          <div class="proj-card__visual proj-card__visual--government" aria-hidden="true"><span>D-NOTHI</span><small>National e-governance</small></div>
-          <div class="proj-card__top">
-            <span class="proj-card__num">05</span>
-            <span class="proj-card__cat">National e-Gov</span>
-            <span class="proj-card__arrow">↗</span>
-          </div>
-          <h3 class="proj-card__name">E-Nothi / D-Nothi</h3>
-          <p class="proj-card__url">digital.nothi.gov.bd</p>
-          <p class="proj-card__desc">Electronic filing system under a2i connecting 15,000+ government offices with AI and digital signatures.</p>
-          <p class="proj-card__impact"><strong>Scale</strong> 15,000+ government offices connected</p>
-          <div class="proj-card__tags">
-            <span>CakePHP</span><span>Vue.js</span><span>AI</span><span>Gov BD</span>
-          </div>
-        </a>
-
-        <a href="https://www.georgiasoftworks.com" target="_blank" rel="noopener noreferrer" class="proj-card reveal" data-hover>
-          <div class="proj-card__visual proj-card__visual--enterprise" aria-hidden="true"><span>GSW</span><small>Enterprise systems</small></div>
-          <div class="proj-card__top">
-            <span class="proj-card__num">06</span>
-            <span class="proj-card__cat">Enterprise</span>
-            <span class="proj-card__arrow">↗</span>
-          </div>
-          <h3 class="proj-card__name">Georgia SoftWorks</h3>
-          <p class="proj-card__url">www.georgiasoftworks.com</p>
-          <p class="proj-card__desc">Web platform for enterprise terminal emulation, SSH/Telnet servers, and industrial communication systems.</p>
-          <p class="proj-card__impact"><strong>Domain</strong> Industrial and secure communications</p>
-          <div class="proj-card__tags">
-            <span>October CMS</span><span>Security</span><span>Enterprise</span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================== EDUCATION ======================== -->
-  <section class="education" id="education">
-    <span class="section__bg-num" aria-hidden="true">05</span>
-    <div class="wrap">
-      <div class="section__head reveal">
-        <span class="eyebrow-num">05</span>
-        <span class="eyebrow-text">Education &amp; Certification</span>
-      </div>
-      <div class="edu-grid">
-        <article class="edu reveal">
-          <div class="edu__top">
-            <div class="edu__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
-                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
-              </svg>
+          <div class="bento__cell reveal">
+            <div class="bento__head">
+              <span class="bento__num">02</span>
+              <h3 class="bento__title">Frontend</h3>
             </div>
-            <span class="edu__badge">Degree · 4 Years</span>
-          </div>
-          <span class="edu__type">Academic Education</span>
-          <h3 class="edu__title">Bachelor of Science (BSc)</h3>
-          <p class="edu__field">Computer Science &amp; Engineering</p>
-          <p class="edu__inst">Bangladesh University of Business and Technology (BUBT)</p>
-          <p class="edu__year">Passed 2020 · Dhaka, Bangladesh</p>
-          <div class="edu__tags">
-            <span>Data Structures</span>
-            <span>OOP</span>
-            <span>Database Systems</span>
-            <span>Software Engineering</span>
-          </div>
-        </article>
-
-        <article class="edu reveal">
-          <div class="edu__top">
-            <div class="edu__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="8" r="6"/>
-                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
-              </svg>
+            <p class="bento__desc">Reactive UI components, interactive dashboards, and clean standards-compliant markup.</p>
+            <div class="bento__tags">
+              <span class="tag tag--hot">Vue.js</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">jQuery</span>
+              <span class="tag">W3C Standards</span>
             </div>
-            <span class="edu__cert">Certified</span>
           </div>
-          <span class="edu__type">Training &amp; Certification</span>
-          <h3 class="edu__title">Web App Development with PHP &amp; Laravel</h3>
-          <p class="edu__field">pondit</p>
-          <p class="edu__inst">Dhaka, Bangladesh</p>
-          <p class="edu__year">Jun 2022 — Nov 2022 · 5 Months</p>
-          <div class="edu__tags">
-            <span>Laravel MVC</span>
-            <span>Eloquent ORM</span>
-            <span>RESTful APIs</span>
-            <span>MySQL</span>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
 
-  <!-- ======================== CONTACT ======================== -->
-  <section class="contact" id="contact">
-    <span class="section__bg-num" aria-hidden="true">06</span>
-    <div class="wrap">
-      <div class="section__head reveal">
-        <span class="eyebrow-num">06</span>
-        <span class="eyebrow-text">Contact</span>
-      </div>
-      <div class="contact__layout">
-        <div class="contact__left reveal">
-          <h2 class="contact__heading">Let's work<br><em>together.</em></h2>
-          <p class="contact__note">Based in Bangladesh — currently working remotely from home. Response within 24 hours.</p>
-          <div class="contact__avail">
-            <span class="status-dot"></span>
-            <div>
-              <strong>Available for Software Engineering &amp; Freelance Roles</strong>
-              <p>Open to full-time Software Engineer positions (remote or on-site in Dhaka / Cumilla) and selected freelance projects.</p>
+          <div class="bento__cell reveal">
+            <div class="bento__head">
+              <span class="bento__num">03</span>
+              <h3 class="bento__title">Data &amp; Infra</h3>
+            </div>
+            <p class="bento__desc">Relational database optimization, caching, full-text search, and asynchronous queues.</p>
+            <div class="bento__tags">
+              <span class="tag tag--hot">MySQL</span>
+              <span class="tag">Redis</span>
+              <span class="tag">RabbitMQ</span>
+              <span class="tag">Elasticsearch</span>
+              <span class="tag">DB Optimization</span>
+            </div>
+          </div>
+
+          <div class="bento__cell bento__cell--wide reveal">
+            <div class="bento__head">
+              <span class="bento__num">04</span>
+              <h3 class="bento__title">Domain &amp; Delivery</h3>
+            </div>
+            <p class="bento__desc">End-to-end delivery for government agencies and international clients, from analysis to production support.</p>
+            <div class="bento__tags">
+              <span class="tag tag--hot">Govt. Projects</span>
+              <span class="tag tag--hot">International Clients</span>
+              <span class="tag">Requirement Analysis</span>
+              <span class="tag">System Support</span>
+              <span class="tag">ML &amp; IT Support</span>
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="contact__right reveal">
-          <a href="mailto:mdsharifulkawsar@gmail.com" class="ch-link" data-hover>
-            <span class="ch-link__label">Email</span>
-            <span class="ch-link__val">mdsharifulkawsar@gmail.com</span>
-            <span class="ch-link__arrow">↗</span>
+    <!-- ======================== EXPERIENCE ======================== -->
+    <section class="experience" id="experience">
+      <span class="section__bg-num" aria-hidden="true">03</span>
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="eyebrow-num">03</span>
+          <span class="eyebrow-text">Career Timeline</span>
+        </div>
+
+        <div class="tl">
+          <article class="tl__item reveal">
+            <div class="tl__marker"><div class="tl__dot tl__dot--active"></div><div class="tl__line"></div></div>
+            <div class="tl__meta">
+              <span class="tl__date">Feb 2026 — Present</span>
+              <span class="tl__badge tl__badge--live">Current</span>
+            </div>
+            <div class="tl__card">
+              <div class="tl__card-head">
+                <div>
+                  <h3 class="tl__role">Software Engineer</h3>
+                  <p class="tl__company">NZ World Tours &amp; Travels</p>
+                </div>
+                <span class="tl__mode tl__mode--remote">Remote · WFH</span>
+              </div>
+              <p class="tl__loc">Banani, Dhaka</p>
+              <ul class="tl__points">
+                <li>Develop and maintain booking, itinerary, and travel portal features for <strong>mynztrip.com</strong> using OOP PHP and Laravel.</li>
+                <li>Implement scalable backend modules and responsive UI updates in a fast-paced remote workflow.</li>
+                <li>Collaborate remotely with product and operations teams to ship reliable releases.</li>
+              </ul>
+              <div class="tl__tech">
+                <span>PHP (OOP)</span><span>Laravel</span><span>MySQL</span><span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="tl__item reveal">
+            <div class="tl__marker"><div class="tl__dot"></div><div class="tl__line"></div></div>
+            <div class="tl__meta">
+              <span class="tl__date">Jul 2021 — Dec 2025</span>
+              <span class="tl__badge">4.5 Years</span>
+            </div>
+            <div class="tl__card">
+              <div class="tl__card-head">
+                <div>
+                  <h3 class="tl__role">Software Engineer</h3>
+                  <p class="tl__company">Tappware Solution Limited</p>
+                </div>
+                <span class="tl__mode">Dhaka</span>
+              </div>
+              <p class="tl__loc">SEL Trident Tower (14F), Purana Paltan, Dhaka-1000</p>
+              <ul class="tl__points">
+                <li>Engineered modules for <strong>E-Nothi / D-Nothi</strong> (a2i), connecting 15,000+ government offices with electronic filing and digital signatures.</li>
+                <li>Built and supported <strong>BSEC IPO Application</strong>, <strong>LAAT (UK)</strong>, <strong>PMS (UK)</strong>, and <strong>Georgia SoftWorks</strong>.</li>
+                <li>Handled database optimization, system planning, requirement analysis, and production support.</li>
+              </ul>
+              <div class="tl__tech">
+                <span>PHP</span><span>Laravel</span><span>CakePHP</span><span>Vue.js</span><span>MySQL</span><span>Redis</span><span>RabbitMQ</span><span>Elasticsearch</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="tl__item reveal">
+            <div class="tl__marker"><div class="tl__dot"></div><div class="tl__line"></div></div>
+            <div class="tl__meta">
+              <span class="tl__date">Mar 2021 — Jun 2021</span>
+              <span class="tl__badge">4 Months</span>
+            </div>
+            <div class="tl__card">
+              <div class="tl__card-head">
+                <div>
+                  <h3 class="tl__role">Intern Software Engineer</h3>
+                  <p class="tl__company">Tappware Solution Limited</p>
+                </div>
+                <span class="tl__mode">Dhaka</span>
+              </div>
+              <p class="tl__loc">SEL Trident Tower (14F), Purana Paltan, Dhaka-1000</p>
+              <ul class="tl__points">
+                <li>Built web applications using PHP frameworks.</li>
+                <li>Troubleshot and fixed bugs in existing production systems.</li>
+              </ul>
+              <div class="tl__tech">
+                <span>PHP</span><span>PHP Frameworks</span><span>Debugging</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="tl__item reveal">
+            <div class="tl__marker"><div class="tl__dot"></div></div>
+            <div class="tl__meta">
+              <span class="tl__date">Jan 2021 — Feb 2021</span>
+              <span class="tl__badge">2 Months</span>
+            </div>
+            <div class="tl__card">
+              <div class="tl__card-head">
+                <div>
+                  <h3 class="tl__role">Jr. Software Engineer</h3>
+                  <p class="tl__company">ASSIST</p>
+                </div>
+                <span class="tl__mode">Dhaka</span>
+              </div>
+              <p class="tl__loc">Mirpur 6, Dhaka 1216</p>
+              <ul class="tl__points">
+                <li>Implemented features and resolved bugs under senior supervision following coding standards and version control.</li>
+                <li>Participated in code reviews, testing, and close collaboration with senior engineers, designers, and QA.</li>
+              </ul>
+              <div class="tl__tech">
+                <span>PHP</span><span>JavaScript</span><span>Version Control</span><span>Testing</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PROJECTS ======================== -->
+    <section class="projects" id="projects">
+      <span class="section__bg-num" aria-hidden="true">04</span>
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="eyebrow-num">04</span>
+          <span class="eyebrow-text">Selected Work</span>
+        </div>
+
+        <div class="proj-grid">
+          <a href="https://www.mynztrip.com" target="_blank" rel="noopener noreferrer" class="proj-card reveal" data-hover>
+            <div class="proj-card__visual proj-card__visual--travel" aria-hidden="true"><span>NZ</span><small>Travel systems</small></div>
+            <div class="proj-card__top">
+              <span class="proj-card__num">01</span>
+              <span class="proj-card__cat">Travel Platform</span>
+              <span class="proj-card__arrow">↗</span>
+            </div>
+            <h3 class="proj-card__name">mynztrip.com</h3>
+            <p class="proj-card__url">www.mynztrip.com</p>
+            <p class="proj-card__desc">Travel platform providing seamless trip planning, booking services, itinerary management, and curated travel experiences.</p>
+            <p class="proj-card__impact"><strong>Contribution</strong> Booking, itinerary, and travel portal features</p>
+            <div class="proj-card__tags">
+              <span>PHP</span><span>Laravel</span><span>International</span>
+            </div>
           </a>
-          <a href="tel:+8801854103003" class="ch-link" data-hover>
-            <span class="ch-link__label">Phone</span>
-            <span class="ch-link__val">+880 1854 103 003</span>
-            <span class="ch-link__arrow">↗</span>
+
+          <a href="https://www.laat.ac.uk" target="_blank" rel="noopener noreferrer" class="proj-card reveal" data-hover>
+            <div class="proj-card__visual proj-card__visual--education" aria-hidden="true"><span>LAAT</span><small>Higher education</small></div>
+            <div class="proj-card__top">
+              <span class="proj-card__num">02</span>
+              <span class="proj-card__cat">Higher Education</span>
+              <span class="proj-card__arrow">↗</span>
+            </div>
+            <h3 class="proj-card__name">LAAT</h3>
+            <p class="proj-card__url">www.laat.ac.uk</p>
+            <p class="proj-card__desc">London Academy for Applied Technology — UK Higher Education platform partnered with Plymouth Marjon University.</p>
+            <p class="proj-card__impact"><strong>Scope</strong> International education platform delivery</p>
+            <div class="proj-card__tags">
+              <span>PHP</span><span>Laravel</span><span>International</span>
+            </div>
           </a>
-          <a href="https://www.linkedin.com/in/shariful-lnkdin/" target="_blank" rel="noopener noreferrer" class="ch-link" data-hover>
-            <span class="ch-link__label">LinkedIn</span>
-            <span class="ch-link__val">linkedin.com/in/shariful-lnkdin</span>
-            <span class="ch-link__arrow">↗</span>
+
+          <a href="https://bsec-ipo.tappware.com" target="_blank" rel="noopener noreferrer" class="proj-card reveal" data-hover>
+            <div class="proj-card__visual proj-card__visual--regulatory" aria-hidden="true"><span>BSEC</span><small>Regulatory workflow</small></div>
+            <div class="proj-card__top">
+              <span class="proj-card__num">03</span>
+              <span class="proj-card__cat">Govt. Regulatory</span>
+              <span class="proj-card__arrow">↗</span>
+            </div>
+            <h3 class="proj-card__name">BSEC IPO Application</h3>
+            <p class="proj-card__url">bsec-ipo.tappware.com</p>
+            <p class="proj-card__desc">Bangladesh Securities and Exchange Commission portal enabling digital IPO applications with regulatory compliance.</p>
+            <p class="proj-card__impact"><strong>Outcome</strong> Digitized IPO application workflows</p>
+            <div class="proj-card__tags">
+              <span>PHP</span><span>Laravel</span><span>Government</span>
+            </div>
           </a>
-          <a href="https://github.com/shariful-git" target="_blank" rel="noopener noreferrer" class="ch-link" data-hover>
-            <span class="ch-link__label">GitHub</span>
-            <span class="ch-link__val">github.com/shariful-git</span>
-            <span class="ch-link__arrow">↗</span>
+
+          <a href="https://prac-sys.co.uk" target="_blank" rel="noopener noreferrer" class="proj-card reveal" data-hover>
+            <div class="proj-card__visual proj-card__visual--saas" aria-hidden="true"><span>PMS</span><small>Practice operations</small></div>
+            <div class="proj-card__top">
+              <span class="proj-card__num">04</span>
+              <span class="proj-card__cat">Accounting SaaS</span>
+              <span class="proj-card__arrow">↗</span>
+            </div>
+            <h3 class="proj-card__name">PMS — Practice Management</h3>
+            <p class="proj-card__url">prac-sys.co.uk</p>
+            <p class="proj-card__desc">Accounting practice management system built to improve workflow productivity and client relationships for UK firms.</p>
+            <p class="proj-card__impact"><strong>Focus</strong> Workflow productivity and client operations</p>
+            <div class="proj-card__tags">
+              <span>PHP</span><span>Laravel</span><span>International</span>
+            </div>
           </a>
-          <a href="https://gitlab.com/shariful-gitlab" target="_blank" rel="noopener noreferrer" class="ch-link" data-hover>
-            <span class="ch-link__label">GitLab</span>
-            <span class="ch-link__val">gitlab.com/shariful-gitlab</span>
-            <span class="ch-link__arrow">↗</span>
+
+          <a href="https://digital.nothi.gov.bd" target="_blank" rel="noopener noreferrer" class="proj-card reveal" data-hover>
+            <div class="proj-card__visual proj-card__visual--government" aria-hidden="true"><span>D-NOTHI</span><small>National e-governance</small></div>
+            <div class="proj-card__top">
+              <span class="proj-card__num">05</span>
+              <span class="proj-card__cat">National e-Gov</span>
+              <span class="proj-card__arrow">↗</span>
+            </div>
+            <h3 class="proj-card__name">E-Nothi / D-Nothi</h3>
+            <p class="proj-card__url">digital.nothi.gov.bd</p>
+            <p class="proj-card__desc">Electronic filing system under a2i connecting 15,000+ government offices with AI and digital signatures.</p>
+            <p class="proj-card__impact"><strong>Scale</strong> 15,000+ government offices connected</p>
+            <div class="proj-card__tags">
+              <span>CakePHP</span><span>Vue.js</span><span>AI</span><span>Gov BD</span>
+            </div>
+          </a>
+
+          <a href="https://www.georgiasoftworks.com" target="_blank" rel="noopener noreferrer" class="proj-card reveal" data-hover>
+            <div class="proj-card__visual proj-card__visual--enterprise" aria-hidden="true"><span>GSW</span><small>Enterprise systems</small></div>
+            <div class="proj-card__top">
+              <span class="proj-card__num">06</span>
+              <span class="proj-card__cat">Enterprise</span>
+              <span class="proj-card__arrow">↗</span>
+            </div>
+            <h3 class="proj-card__name">Georgia SoftWorks</h3>
+            <p class="proj-card__url">www.georgiasoftworks.com</p>
+            <p class="proj-card__desc">Web platform for enterprise terminal emulation, SSH/Telnet servers, and industrial communication systems.</p>
+            <p class="proj-card__impact"><strong>Domain</strong> Industrial and secure communications</p>
+            <div class="proj-card__tags">
+              <span>October CMS</span><span>Security</span><span>Enterprise</span>
+            </div>
           </a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- ======================== EDUCATION ======================== -->
+    <section class="education" id="education">
+      <span class="section__bg-num" aria-hidden="true">05</span>
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="eyebrow-num">05</span>
+          <span class="eyebrow-text">Education &amp; Certifications</span>
+        </div>
+        <div class="edu-grid">
+          <article class="edu reveal">
+            <div class="edu__top">
+              <div class="edu__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </div>
+              <span class="edu__badge">Degree · 4 Years</span>
+            </div>
+            <span class="edu__type">Academic Education</span>
+            <h3 class="edu__title">Bachelor of Science (BSc)</h3>
+            <p class="edu__field">Computer Science &amp; Engineering</p>
+            <p class="edu__inst">Bangladesh University of Business and Technology (BUBT)</p>
+            <p class="edu__year">Passed 2020 · Dhaka, Bangladesh</p>
+            <div class="edu__tags">
+              <span>Data Structures</span>
+              <span>OOP</span>
+              <span>Database Systems</span>
+              <span>Software Engineering</span>
+            </div>
+          </article>
+
+          <article class="edu reveal">
+            <div class="edu__top">
+              <div class="edu__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6"/>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+                </svg>
+              </div>
+              <span class="edu__cert">Certified</span>
+            </div>
+            <span class="edu__type">Training &amp; Certification</span>
+            <h3 class="edu__title">Web App Development with PHP &amp; Laravel</h3>
+            <p class="edu__field">pondit</p>
+            <p class="edu__inst">Dhaka, Bangladesh</p>
+            <p class="edu__year">Jun 2022 — Nov 2022 · 5 Months</p>
+            <div class="edu__tags">
+              <span>Laravel MVC</span>
+              <span>Eloquent ORM</span>
+              <span>RESTful APIs</span>
+              <span>MySQL</span>
+            </div>
+          </article>
+
+          <article class="edu reveal">
+            <div class="edu__top">
+              <div class="edu__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="6" width="12" height="12" rx="2"/>
+                  <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4M10 10h4v4h-4z"/>
+                </svg>
+              </div>
+              <span class="edu__badge">Training · 2021</span>
+            </div>
+            <span class="edu__type">Training &amp; Certification</span>
+            <h3 class="edu__title">Machine Learning</h3>
+            <p class="edu__field">IIT, University of Dhaka</p>
+            <p class="edu__inst">“Hire and Train” Program</p>
+            <p class="edu__year">2021 · Dhaka, Bangladesh</p>
+            <div class="edu__tags">
+              <span>Machine Learning</span>
+              <span>Hire &amp; Train</span>
+            </div>
+          </article>
+
+          <article class="edu reveal">
+            <div class="edu__top">
+              <div class="edu__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2"/>
+                  <path d="M8 21h8M12 17v4"/>
+                </svg>
+              </div>
+              <span class="edu__cert">Certified</span>
+            </div>
+            <span class="edu__type">Professional Certificate</span>
+            <h3 class="edu__title">Google IT Support</h3>
+            <p class="edu__field">Google · Coursera</p>
+            <p class="edu__inst">Online (coursera.org)</p>
+            <p class="edu__year">2021</p>
+            <div class="edu__tags">
+              <span>Troubleshooting</span>
+              <span>Networking</span>
+              <span>Operating Systems</span>
+              <span>System Administration</span>
+              <span>IT Security</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== CONTACT ======================== -->
+    <section class="contact" id="contact">
+      <span class="section__bg-num" aria-hidden="true">06</span>
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="eyebrow-num">06</span>
+          <span class="eyebrow-text">Contact</span>
+        </div>
+        <div class="contact__layout">
+          <div class="contact__left reveal">
+            <h2 class="contact__heading">Let's work<br><em>together.</em></h2>
+            <p class="contact__note">Based in Bangladesh — currently working remotely from home. Response within 24 hours.</p>
+            <div class="contact__avail">
+              <span class="status-dot"></span>
+              <div>
+                <strong>Available for Software Engineering &amp; Freelance Roles</strong>
+                <p>Open to full-time Software Engineer positions (remote or on-site in Dhaka / Cumilla) and selected freelance projects.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__right reveal">
+            <a href="assets/documents/Md-Shariful-Islam-CV.pdf" target="_blank" rel="noopener" class="ch-link" data-cv-preview data-hover>
+              <span class="ch-link__label">CV</span>
+              <span class="ch-link__val">Preview &amp; download my CV <small>PDF</small></span>
+              <span class="ch-link__arrow">↗</span>
+            </a>
+            <a href="mailto:mdsharifulkawsar@gmail.com" class="ch-link" data-hover>
+              <span class="ch-link__label">Email</span>
+              <span class="ch-link__val">mdsharifulkawsar@gmail.com</span>
+              <span class="ch-link__arrow">↗</span>
+            </a>
+            <a href="tel:+8801854103003" class="ch-link" data-hover>
+              <span class="ch-link__label">Phone</span>
+              <span class="ch-link__val">+880 1854 103 003</span>
+              <span class="ch-link__arrow">↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/shariful-lnkdin/" target="_blank" rel="noopener noreferrer" class="ch-link" data-hover>
+              <span class="ch-link__label">LinkedIn</span>
+              <span class="ch-link__val">linkedin.com/in/shariful-lnkdin</span>
+              <span class="ch-link__arrow">↗</span>
+            </a>
+            <a href="https://github.com/shariful-git" target="_blank" rel="noopener noreferrer" class="ch-link" data-hover>
+              <span class="ch-link__label">GitHub</span>
+              <span class="ch-link__val">github.com/shariful-git</span>
+              <span class="ch-link__arrow">↗</span>
+            </a>
+            <a href="https://gitlab.com/shariful-gitlab" target="_blank" rel="noopener noreferrer" class="ch-link" data-hover>
+              <span class="ch-link__label">GitLab</span>
+              <span class="ch-link__val">gitlab.com/shariful-gitlab</span>
+              <span class="ch-link__arrow">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Footer -->
@@ -633,7 +712,27 @@
     </div>
   </footer>
 
-  <script src="script.js" defer></script>
+  <!-- CV preview (desktop). On phones/tablets the CV links open the PDF in a new tab instead. -->
+  <dialog class="cv-modal" id="cvModal" aria-labelledby="cvModalTitle">
+    <div class="cv-modal__head">
+      <div class="cv-modal__heading">
+        <span class="cv-modal__eyebrow">Curriculum Vitae · PDF · 3 pages</span>
+        <h2 class="cv-modal__title" id="cvModalTitle">Md Shariful Islam — CV</h2>
+      </div>
+      <div class="cv-modal__actions">
+        <a href="assets/documents/Md-Shariful-Islam-CV.pdf" target="_blank" rel="noopener" class="btn btn--ghost btn--sm" data-hover>Open in new tab ↗</a>
+        <a href="assets/documents/Md-Shariful-Islam-CV.pdf" download="Md-Shariful-Islam-CV.pdf" class="btn btn--primary btn--sm" data-hover>Download PDF ↓</a>
+        <button type="button" class="cv-modal__close" data-cv-close aria-label="Close CV preview" data-hover>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="cv-modal__body">
+      <iframe class="cv-modal__frame" title="CV of Md Shariful Islam (PDF preview)" data-src="assets/documents/Md-Shariful-Islam-CV.pdf#view=FitH"></iframe>
+    </div>
+  </dialog>
+
+  <script src="assets/js/main.js" defer></script>
 </body>
 
 </html>

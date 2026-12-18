@@ -1,3 +1,18 @@
+/**
+ * Md Shariful Islam — Portfolio
+ * Vanilla JS, no dependencies. Loaded with `defer` from index.html.
+ *
+ * Contents
+ *   1. Cursor ring          — soft ring trailing the pointer (fine pointers only)
+ *   2. Scroll reveals       — fades in `.reveal` elements as they enter the viewport
+ *   3. Hero entrance        — staggered `.anim-hero` animation on load
+ *   4. Counters             — counts up the `[data-count]` stats in the hero panel
+ *   5. Navigation           — scrolled state, active section, liquid pill indicator
+ *   6. Mobile menu          — open/close, focus trap, Esc to close
+ *   7. CV preview           — PDF in a <dialog> on desktop, new tab elsewhere
+ *
+ * Respects `prefers-reduced-motion` throughout.
+ */
 (() => {
     'use strict';
 
@@ -338,10 +353,43 @@
         if (window.innerWidth > 768 && mobNav && mobNav.classList.contains('open')) closeMob();
     });
 
-    // Print-friendly resume: browsers can save the result as a PDF.
-    const printResume = document.getElementById('printResume');
-    if (printResume) {
-        printResume.addEventListener('click', () => window.print());
+    // =============================================
+    // CV PREVIEW — modal PDF viewer on desktop.
+    // Links point at the PDF (target=_blank), so without JS, on phones/tablets,
+    // or where the browser can't show PDFs inline, they simply open it in a new tab.
+    // =============================================
+    const cvModal = document.getElementById('cvModal');
+    const cvFrame = cvModal ? cvModal.querySelector('.cv-modal__frame') : null;
+    const cvClose = cvModal ? cvModal.querySelector('[data-cv-close]') : null;
+
+    function canPreviewInline() {
+        if (!cvModal || !cvFrame || typeof cvModal.showModal !== 'function') return false;
+        if (navigator.pdfViewerEnabled === false) return false;
+        return window.matchMedia('(min-width: 769px) and (pointer: fine)').matches;
+    }
+
+    function openCv(e) {
+        if (!canPreviewInline()) return; // fall back to the link's default (new tab)
+        e.preventDefault();
+        closeMob();
+        if (!cvFrame.getAttribute('src')) cvFrame.setAttribute('src', cvFrame.dataset.src);
+        cvModal.showModal();
+        document.body.classList.add('cv-open');
+        if (cvClose) cvClose.focus();
+    }
+
+    document.querySelectorAll('[data-cv-preview]').forEach((link) => {
+        link.addEventListener('click', openCv);
+    });
+
+    if (cvModal) {
+        // <dialog> handles Esc, focus trapping and focus return natively
+        cvModal.addEventListener('close', () => document.body.classList.remove('cv-open'));
+        // click on the dimmed backdrop closes it
+        cvModal.addEventListener('click', (e) => {
+            if (e.target === cvModal) cvModal.close();
+        });
+        if (cvClose) cvClose.addEventListener('click', () => cvModal.close());
     }
 
     // Anchor scrolling is handled natively: CSS `scroll-behavior: smooth`

@@ -1,0 +1,48 @@
+/* Typography & section headings */
+
+h1, h2, h3 {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+h2 em { font-style: italic; }
+
+.eyebrow-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.eyebrow-text {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--text-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-left: 0.6rem;
+}
+
+.section__head {
+  display: flex;
+  align-items: center;
+  margin-bottom: 3rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.section__bg-num {
+  position: absolute;
+  top: 1rem;
+  right: 2rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(6rem, 14vw, 12rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: rgba(17,17,16,0.045);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+}
